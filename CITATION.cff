@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Learning a General-Purpose Brain Embedding from Multi-Contrast MRI"
+message: "If you use these materials, please cite the thesis and this repository."
+type: software
+authors:
+  - family-names: Dian
+    given-names: Yu
+    affiliation: National University of Singapore
+repository-code: "https://github.com/evelyn77yu/learning-general-purpose-brain-embedding-from-multi-contrast-mri"
+version: "thesis-v10"
+date-released: "2026-11-15"
+license: MIT
+abstract: >-
+  Reproducibility materials for a study of label-free self-supervised
+  adaptation of a radiology vision encoder on multi-contrast brain MRI.

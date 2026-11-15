@@ -1,0 +1,87 @@
+{
+ "note": "v5 supplementary analysis 2: site versus diagnosis readout on BrainLat from the same frozen embeddings.",
+ "n": 102,
+ "sites": {
+  "CLB": 45,
+  "COA": 9,
+  "COB": 37,
+  "PE": 11
+ },
+ "site_chance": 25.0,
+ "site_by_diagnosis": {
+  "CLB": {
+   "patients": 34,
+   "controls": 11
+  },
+  "COA": {
+   "patients": 0,
+   "controls": 9
+  },
+  "COB": {
+   "patients": 25,
+   "controls": 12
+  },
+  "PE": {
+   "patients": 10,
+   "controls": 1
+  }
+ },
+ "models": {
+  "V0": {
+   "site_BA": 51.54,
+   "diagnosis_BA": 56.84
+  },
+  "A1": {
+   "site_BA": 49.46,
+   "diagnosis_BA": 60.05
+  },
+  "A2": {
+   "site_BA": 53.79,
+   "diagnosis_BA": 62.61
+  },
+  "A3": {
+   "site_BA": 55.5,
+   "diagnosis_BA": 60.63
+  },
+  "B1": {
+   "site_BA": 50.09,
+   "diagnosis_BA": 64.62
+  },
+  "B2": {
+   "site_BA": 50.7,
+   "diagnosis_BA": 58.84
+  },
+  "B3": {
+   "site_BA": 55.06,
+   "diagnosis_BA": 61.09
+  },
+  "C1": {
+   "site_BA": 50.22,
+   "diagnosis_BA": 59.62
+  },
+  "C2": {
+   "site_BA": 48.96,
+   "diagnosis_BA": 60.96
+  },
+  "C3": {
+   "site_BA": 53.37,
+   "diagnosis_BA": 61.13
+  },
+  "A1r": {
+   "site_BA": 44.49,
+   "diagnosis_BA": 60.21
+  },
+  "A2r": {
+   "site_BA": 47.03,
+   "diagnosis_BA": 57.99
+  },
+  "A3r": {
+   "site_BA": 61.36,
+   "diagnosis_BA": 65.04
+  },
+  "C3r": {
+   "site_BA": 56.14,
+   "diagnosis_BA": 62.62
+  }
+ }
+}

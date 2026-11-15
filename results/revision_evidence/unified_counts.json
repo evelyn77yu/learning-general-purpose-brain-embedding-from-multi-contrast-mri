@@ -1,0 +1,137 @@
+{
+ "models": {
+  "formal_fp32": [
+   "A1",
+   "A2",
+   "A3",
+   "B1",
+   "B2",
+   "B3",
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "implementation_control": [
+   "P1"
+  ],
+  "baseline": [
+   "V0"
+  ],
+  "appendix": [
+   "X1",
+   "X3a",
+   "X3b",
+   "X3c",
+   "X4a",
+   "X4b",
+   "X4c",
+   "A3o"
+  ]
+ },
+ "brainlat_full768_mean_above_V0": {
+  "formal_fp32": "8/9",
+  "models_above": [
+   "A1",
+   "A2",
+   "A3",
+   "B1",
+   "B2",
+   "B3",
+   "C2",
+   "C3"
+  ],
+  "including_P1": "9/10",
+  "note": "count of mean differences only; not a success rate or significance statement"
+ },
+ "cohorts": {
+  "brainlat": {
+   "n": 110,
+   "positives": 76,
+   "negatives": 34,
+   "age_pos": [
+    70.5,
+    10.0
+   ],
+   "age_neg": [
+    64.1,
+    9.8
+   ],
+   "female_pos": 0.55,
+   "female_neg": 0.62
+  },
+  "brainlat_am": {
+   "n": 64,
+   "positives": 32,
+   "negatives": 32,
+   "age_pos": [
+    63.3,
+    7.7
+   ],
+   "age_neg": [
+    65.4,
+    8.6
+   ],
+   "female_pos": 0.56,
+   "female_neg": 0.62
+  },
+  "brainlat_ftd": {
+   "n": 60,
+   "positives": 26,
+   "negatives": 34,
+   "age_pos": [
+    65.4,
+    9.5
+   ],
+   "age_neg": [
+    64.1,
+    9.8
+   ],
+   "female_pos": 0.5,
+   "female_neg": 0.62
+  },
+  "taowu": {
+   "n": 40,
+   "positives": 20,
+   "negatives": 20,
+   "age_pos": [
+    65.2,
+    4.3
+   ],
+   "age_neg": [
+    64.8,
+    5.4
+   ],
+   "female_pos": 0.45,
+   "female_neg": 0.4
+  },
+  "b4_sex": {
+   "n": 1189,
+   "male": 521,
+   "female": 668,
+   "sources": 7
+  }
+ },
+ "pt002": {
+  "n": 59,
+  "control": 21,
+  "dementia": 20,
+  "parkinson": 18,
+  "binary": "38 disease vs 21 control",
+  "shared_subjects": "binary and 3-class use the same 59 subjects"
+ },
+ "brainlat_subsets_share_subjects": true,
+ "b4_missing_sequence": {
+  "n": 513,
+  "modalities": {
+   "T1w+T2w+FLAIR": 1,
+   "T1w+T2w": 348,
+   "T1w+FLAIR": 164
+  }
+ },
+ "val499": {
+  "n": 499,
+  "three_sequence": 214,
+  "core_PT009_three_sequence_val199": 199,
+  "note": "214 = all three-sequence cases in val499; 199 = PT009 core subset; different sets"
+ }
+}

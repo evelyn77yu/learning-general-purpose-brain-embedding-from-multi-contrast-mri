@@ -1,0 +1,773 @@
+{
+ "protocol": "v6.1 section 5.2: minimal site control for the BrainLat FTD observation (CPU only, read-only on existing features).\n\nCohort: BrainLat FTD vs CN in B4 (n = 60; identical selection to extended_tasks_20261106 'brainlat_ftd').\nSite = first component of the original BrainLat path (same definition as revision_evidence_20261107/code/c4_covariates_qc.py).\nIt is a data-derived proxy for acquisition site, not a verified scanner record.\nModels: V0; A1, A2, A3 with three seeds each (current numbering; see models.py).\n\nMain analysis (60 people; ONE fixed outer split shared by every readout and model):\n  10 repeats x stratified 5-fold by diagnosis (seed 20260911 + repeat), inner 3-fold selects C in {.001,.01,.1,1};\n  StandardScaler fitted on the training part only. Readouts:\n    site                      site one-hot\n    cov                       age + sex + site one-hot (common covariate baseline)\n    emb:<model>               case embedding (mean of available contrasts)\n    emb+cov:<model>           embedding + age + sex + site one-hot\n  Pre-specified primary comparisons (Holm over the 3): BA(emb+cov) of A3 - A1, A3 - A2, A3 - V0 (seed means).\n  Also reported: each model's increment BA(emb+cov) - BA(cov), and the same comparisons for emb alone.\nWithin-site sensitivity (CLB + COB only, the two sites that contain both classes; n = 47):\n  outer folds stratified by site x diagnosis (10 x 5, same seeds); readouts fitted on the pooled training part;\n  out-of-fold BA computed separately inside CLB and inside COB; summary = unweighted mean of the two site BAs\n  (pre-specified). Readouts: emb and emb+cov (age + sex; site is constant within a site so it is dropped).\n  Comparisons A3 - A1, A3 - A2, A3 - V0 on the summary (descriptive intervals; no extra correction).\nUncertainty: subject bootstrap (2,000; main analysis: resample people; within-site: resample people inside each\n  site), the same draws for every model and readout; BA recomputed from stored out-of-fold predictions and averaged\n  over repeats; conditional on the trained encoders.\nOutputs: results/site_control.json (aggregates); out-of-fold predictions -> private/ (not published).\n",
+ "code_sha256": "1a1a52edcb5e143ad5fc0704cda2861dcc048bfefeb9779bc78d2e8ffbae645b",
+ "meta": {
+  "n": 60,
+  "FTD": 26,
+  "CN": 34,
+  "site_by_diagnosis": {
+   "AR": {
+    "FTD": 0,
+    "CN": 1
+   },
+   "CLA": {
+    "FTD": 1,
+    "CN": 0
+   },
+   "CLB": {
+    "FTD": 7,
+    "CN": 11
+   },
+   "COA": {
+    "FTD": 0,
+    "CN": 9
+   },
+   "COB": {
+    "FTD": 17,
+    "CN": 12
+   },
+   "MXB": {
+    "FTD": 1,
+    "CN": 0
+   },
+   "PE": {
+    "FTD": 0,
+    "CN": 1
+   }
+  },
+  "site_definition": "first path component of the original BrainLat T1w file"
+ },
+ "main": {
+  "site": {
+   "point": 58.43,
+   "ci95": [
+    48.0,
+    67.97
+   ],
+   "p_boot": 0.0005
+  },
+  "cov": {
+   "point": 58.22,
+   "ci95": [
+    47.05,
+    68.4
+   ],
+   "p_boot": 0.0005
+  },
+  "per_model": {
+   "V0": {
+    "emb": 58.95,
+    "emb_cov": 60.21,
+    "increment_over_cov": {
+     "point": 1.99,
+     "ci95": [
+      -13.17,
+      17.04
+     ],
+     "p_boot": 0.822
+    }
+   },
+   "A1_s1": {
+    "emb": 56.36,
+    "emb_cov": 57.36,
+    "increment_over_cov": {
+     "point": -0.86,
+     "ci95": [
+      -16.88,
+      15.74
+     ],
+     "p_boot": 0.885
+    }
+   },
+   "A1_s2": {
+    "emb": 56.33,
+    "emb_cov": 56.84,
+    "increment_over_cov": {
+     "point": -1.38,
+     "ci95": [
+      -17.36,
+      14.38
+     ],
+     "p_boot": 0.846
+    }
+   },
+   "A1_s3": {
+    "emb": 58.14,
+    "emb_cov": 58.83,
+    "increment_over_cov": {
+     "point": 0.61,
+     "ci95": [
+      -15.05,
+      15.8
+     ],
+     "p_boot": 0.978
+    }
+   },
+   "A2_s1": {
+    "emb": 57.29,
+    "emb_cov": 58.16,
+    "increment_over_cov": {
+     "point": -0.07,
+     "ci95": [
+      -14.82,
+      15.14
+     ],
+     "p_boot": 0.967
+    }
+   },
+   "A2_s2": {
+    "emb": 57.36,
+    "emb_cov": 57.41,
+    "increment_over_cov": {
+     "point": -0.81,
+     "ci95": [
+      -16.95,
+      14.98
+     ],
+     "p_boot": 0.91
+    }
+   },
+   "A2_s3": {
+    "emb": 57.21,
+    "emb_cov": 57.5,
+    "increment_over_cov": {
+     "point": -0.72,
+     "ci95": [
+      -15.7,
+      14.45
+     ],
+     "p_boot": 0.91
+    }
+   },
+   "A3_s1": {
+    "emb": 65.71,
+    "emb_cov": 65.48,
+    "increment_over_cov": {
+     "point": 7.25,
+     "ci95": [
+      -7.31,
+      21.65
+     ],
+     "p_boot": 0.347
+    }
+   },
+   "A3_s2": {
+    "emb": 62.47,
+    "emb_cov": 63.57,
+    "increment_over_cov": {
+     "point": 5.35,
+     "ci95": [
+      -10.73,
+      20.92
+     ],
+     "p_boot": 0.499
+    }
+   },
+   "A3_s3": {
+    "emb": 65.63,
+    "emb_cov": 64.99,
+    "increment_over_cov": {
+     "point": 6.76,
+     "ci95": [
+      -8.34,
+      21.4
+     ],
+     "p_boot": 0.368
+    }
+   },
+   "D1": {
+    "emb": 59.71,
+    "emb_cov": 60.15,
+    "increment_over_cov": {
+     "point": 1.92,
+     "ci95": [
+      -12.73,
+      16.31
+     ],
+     "p_boot": 0.839
+    }
+   },
+   "D2": {
+    "emb": 64.19,
+    "emb_cov": 65.31,
+    "increment_over_cov": {
+     "point": 7.08,
+     "ci95": [
+      -7.52,
+      21.2
+     ],
+     "p_boot": 0.386
+    }
+   },
+   "D3": {
+    "emb": 61.66,
+    "emb_cov": 62.59,
+    "increment_over_cov": {
+     "point": 4.37,
+     "ci95": [
+      -10.62,
+      18.74
+     ],
+     "p_boot": 0.627
+    }
+   }
+  },
+  "per_method": {
+   "V0": {
+    "emb": {
+     "point": 58.95,
+     "ci95": [
+      49.43,
+      67.25
+     ],
+     "p_boot": 0.0005
+    },
+    "emb_cov": {
+     "point": 60.21,
+     "ci95": [
+      50.63,
+      68.68
+     ],
+     "p_boot": 0.0005
+    },
+    "increment_over_cov": {
+     "point": 1.99,
+     "ci95": [
+      -13.17,
+      17.04
+     ],
+     "p_boot": 0.822
+    }
+   },
+   "A1": {
+    "emb": {
+     "point": 56.95,
+     "ci95": [
+      47.37,
+      66.04
+     ],
+     "p_boot": 0.0005
+    },
+    "emb_cov": {
+     "point": 57.68,
+     "ci95": [
+      48.12,
+      66.57
+     ],
+     "p_boot": 0.0005
+    },
+    "increment_over_cov": {
+     "point": -0.54,
+     "ci95": [
+      -16.07,
+      15.04
+     ],
+     "p_boot": 0.925
+    }
+   },
+   "A2": {
+    "emb": {
+     "point": 57.29,
+     "ci95": [
+      49.01,
+      65.32
+     ],
+     "p_boot": 0.0005
+    },
+    "emb_cov": {
+     "point": 57.69,
+     "ci95": [
+      49.51,
+      65.76
+     ],
+     "p_boot": 0.0005
+    },
+    "increment_over_cov": {
+     "point": -0.54,
+     "ci95": [
+      -15.18,
+      14.27
+     ],
+     "p_boot": 0.934
+    }
+   },
+   "A3": {
+    "emb": {
+     "point": 64.6,
+     "ci95": [
+      55.36,
+      73.72
+     ],
+     "p_boot": 0.0005
+    },
+    "emb_cov": {
+     "point": 64.68,
+     "ci95": [
+      55.52,
+      73.68
+     ],
+     "p_boot": 0.0005
+    },
+    "increment_over_cov": {
+     "point": 6.46,
+     "ci95": [
+      -8.46,
+      21.04
+     ],
+     "p_boot": 0.403
+    }
+   }
+  },
+  "primary_emb_cov": {
+   "A3-A1": {
+    "point": 7.0,
+    "ci95": [
+     -0.4,
+     15.29
+    ],
+    "p_boot": 0.071,
+    "p_holm": 0.142
+   },
+   "A3-A2": {
+    "point": 6.99,
+    "ci95": [
+     0.16,
+     13.98
+    ],
+    "p_boot": 0.042,
+    "p_holm": 0.126
+   },
+   "A3-V0": {
+    "point": 4.46,
+    "ci95": [
+     -4.1,
+     13.31
+    ],
+    "p_boot": 0.317,
+    "p_holm": 0.317
+   }
+  },
+  "secondary_emb_only": {
+   "A3-A1": {
+    "point": 7.66,
+    "ci95": [
+     0.29,
+     16.13
+    ],
+    "p_boot": 0.042
+   },
+   "A3-A2": {
+    "point": 7.32,
+    "ci95": [
+     0.56,
+     14.41
+    ],
+    "p_boot": 0.035
+   },
+   "A3-V0": {
+    "point": 5.66,
+    "ci95": [
+     -2.81,
+     14.53
+    ],
+    "p_boot": 0.208
+   }
+  }
+ },
+ "within_site": {
+  "n": 47,
+  "sites": {
+   "CLB": {
+    "FTD": 7,
+    "CN": 11
+   },
+   "COB": {
+    "FTD": 17,
+    "CN": 12
+   }
+  },
+  "weights": "unweighted mean of CLB and COB BA",
+  "cov": {
+   "per_site": {
+    "CLB": 45.58,
+    "COB": 51.67
+   },
+   "point": 48.63,
+   "ci95": [
+    41.03,
+    56.13
+   ],
+   "p_boot": 0.0005
+  },
+  "per_model": {
+   "V0": {
+    "emb": {
+     "per_site": {
+      "CLB": 71.36,
+      "COB": 47.03
+     },
+     "mean": 59.2
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 72.73,
+      "COB": 47.03
+     },
+     "mean": 59.88
+    }
+   },
+   "A1_s1": {
+    "emb": {
+     "per_site": {
+      "CLB": 66.17,
+      "COB": 43.55
+     },
+     "mean": 54.86
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 67.08,
+      "COB": 43.8
+     },
+     "mean": 55.44
+    }
+   },
+   "A1_s2": {
+    "emb": {
+     "per_site": {
+      "CLB": 67.99,
+      "COB": 53.33
+     },
+     "mean": 60.66
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 68.9,
+      "COB": 53.5
+     },
+     "mean": 61.2
+    }
+   },
+   "A1_s3": {
+    "emb": {
+     "per_site": {
+      "CLB": 72.66,
+      "COB": 50.88
+     },
+     "mean": 61.77
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 73.38,
+      "COB": 51.59
+     },
+     "mean": 62.48
+    }
+   },
+   "A2_s1": {
+    "emb": {
+     "per_site": {
+      "CLB": 69.29,
+      "COB": 49.12
+     },
+     "mean": 59.2
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 69.55,
+      "COB": 49.41
+     },
+     "mean": 59.48
+    }
+   },
+   "A2_s2": {
+    "emb": {
+     "per_site": {
+      "CLB": 69.22,
+      "COB": 47.03
+     },
+     "mean": 58.13
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 69.68,
+      "COB": 47.03
+     },
+     "mean": 58.35
+    }
+   },
+   "A2_s3": {
+    "emb": {
+     "per_site": {
+      "CLB": 61.69,
+      "COB": 53.75
+     },
+     "mean": 57.72
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 62.6,
+      "COB": 53.63
+     },
+     "mean": 58.11
+    }
+   },
+   "A3_s1": {
+    "emb": {
+     "per_site": {
+      "CLB": 72.08,
+      "COB": 55.64
+     },
+     "mean": 63.86
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 70.65,
+      "COB": 56.23
+     },
+     "mean": 63.44
+    }
+   },
+   "A3_s2": {
+    "emb": {
+     "per_site": {
+      "CLB": 69.22,
+      "COB": 59.22
+     },
+     "mean": 64.22
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 69.94,
+      "COB": 59.22
+     },
+     "mean": 64.58
+    }
+   },
+   "A3_s3": {
+    "emb": {
+     "per_site": {
+      "CLB": 71.56,
+      "COB": 57.79
+     },
+     "mean": 64.68
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 72.73,
+      "COB": 58.21
+     },
+     "mean": 65.47
+    }
+   },
+   "D1": {
+    "emb": {
+     "per_site": {
+      "CLB": 65.91,
+      "COB": 50.2
+     },
+     "mean": 58.05
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 67.34,
+      "COB": 50.49
+     },
+     "mean": 58.91
+    }
+   },
+   "D2": {
+    "emb": {
+     "per_site": {
+      "CLB": 62.53,
+      "COB": 49.58
+     },
+     "mean": 56.06
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 62.08,
+      "COB": 50.0
+     },
+     "mean": 56.04
+    }
+   },
+   "D3": {
+    "emb": {
+     "per_site": {
+      "CLB": 62.53,
+      "COB": 47.5
+     },
+     "mean": 55.02
+    },
+    "emb+cov": {
+     "per_site": {
+      "CLB": 62.08,
+      "COB": 48.55
+     },
+     "mean": 55.32
+    }
+   }
+  },
+  "per_method": {
+   "V0": {
+    "emb": {
+     "point": 59.2,
+     "ci95": [
+      46.87,
+      70.6
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 71.36,
+      "COB": 47.03
+     }
+    },
+    "emb+cov": {
+     "point": 59.88,
+     "ci95": [
+      47.61,
+      71.16
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 72.73,
+      "COB": 47.03
+     }
+    }
+   },
+   "A1": {
+    "emb": {
+     "point": 59.1,
+     "ci95": [
+      47.23,
+      69.55
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 68.94,
+      "COB": 49.26
+     }
+    },
+    "emb+cov": {
+     "point": 59.71,
+     "ci95": [
+      47.67,
+      70.21
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 69.78,
+      "COB": 49.63
+     }
+    }
+   },
+   "A2": {
+    "emb": {
+     "point": 58.35,
+     "ci95": [
+      47.18,
+      68.12
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 66.73,
+      "COB": 49.97
+     }
+    },
+    "emb+cov": {
+     "point": 58.65,
+     "ci95": [
+      47.54,
+      68.44
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 67.27,
+      "COB": 50.02
+     }
+    }
+   },
+   "A3": {
+    "emb": {
+     "point": 64.25,
+     "ci95": [
+      52.61,
+      75.31
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 70.95,
+      "COB": 57.55
+     }
+    },
+    "emb+cov": {
+     "point": 64.49,
+     "ci95": [
+      52.95,
+      75.57
+     ],
+     "p_boot": 0.0005,
+     "per_site": {
+      "CLB": 71.1,
+      "COB": 57.88
+     }
+    }
+   }
+  },
+  "comparisons": {
+   "emb": {
+    "A3-A1": {
+     "point": 5.15,
+     "ci95": [
+      -2.1,
+      12.52
+     ],
+     "p_boot": 0.169
+    },
+    "A3-A2": {
+     "point": 5.9,
+     "ci95": [
+      -1.54,
+      12.59
+     ],
+     "p_boot": 0.104
+    },
+    "A3-V0": {
+     "point": 5.05,
+     "ci95": [
+      -2.74,
+      12.89
+     ],
+     "p_boot": 0.191
+    }
+   },
+   "emb+cov": {
+    "A3-A1": {
+     "point": 4.79,
+     "ci95": [
+      -2.76,
+      12.27
+     ],
+     "p_boot": 0.21
+    },
+    "A3-A2": {
+     "point": 5.85,
+     "ci95": [
+      -1.55,
+      12.57
+     ],
+     "p_boot": 0.106
+    },
+    "A3-V0": {
+     "point": 4.61,
+     "ci95": [
+      -2.75,
+      11.81
+     ],
+     "p_boot": 0.217
+    }
+   }
+  }
+ }
+}

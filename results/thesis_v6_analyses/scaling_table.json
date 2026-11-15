@@ -1,0 +1,484 @@
+{
+ "note": "v6.1: scaling table for the three objectives (A1->B, A2->C, A3->D) with V0. Read-only aggregation of archived readouts\nplus representation metrics recomputed on the 499-case validation features (same functions as\nthesis_v5_20261109/code/seed_table.py: effective rank, linear CKA to V0, 5-fold probes for number of sequences and source).\n2k points are seed means (3 seeds; C3 has 2 seeds); 4k-8k points are single runs. Output: results/scaling_table.json.",
+ "points": {
+  "V0": [
+   "V0"
+  ],
+  "A1": [
+   "A1_s1",
+   "A1_s2",
+   "A1_s3"
+  ],
+  "B1": [
+   "B1"
+  ],
+  "B2": [
+   "B2"
+  ],
+  "B3": [
+   "B3"
+  ],
+  "A2": [
+   "A2_s1",
+   "A2_s2",
+   "A2_s3"
+  ],
+  "C1": [
+   "C1"
+  ],
+  "C2": [
+   "C2"
+  ],
+  "C3": [
+   "C3_s1",
+   "C3_s2"
+  ],
+  "A3": [
+   "A3_s1",
+   "A3_s2",
+   "A3_s3"
+  ],
+  "D1": [
+   "D1"
+  ],
+  "D2": [
+   "D2"
+  ],
+  "D3": [
+   "D3"
+  ]
+ },
+ "per_point": {
+  "V0": {
+   "PT002 binary": 64.8643,
+   "PT002 3-class": 47.7778,
+   "BrainLat all": 58.11,
+   "BrainLat age-matched": 59.98,
+   "BrainLat FTD": 59.03,
+   "Tao Wu": 50.75,
+   "T1-only flip rate (%)": 12.52,
+   "Effective rank": 255.3492,
+   "CKA to V0": 1.0,
+   "Probe: no. of sequences": 0.918,
+   "Probe: source": 0.5859
+  },
+  "A1": {
+   "PT002 binary": 64.2905,
+   "PT002 3-class": 45.5889,
+   "BrainLat all": 60.0933,
+   "BrainLat age-matched": 61.42,
+   "BrainLat FTD": 56.9033,
+   "Tao Wu": 57.75,
+   "T1-only flip rate (%)": 15.3633,
+   "Effective rank": 169.428,
+   "CKA to V0": 0.681,
+   "Probe: no. of sequences": 0.8766,
+   "Probe: source": 0.4703
+  },
+  "B1": {
+   "PT002 binary": 68.2571,
+   "PT002 3-class": 45.4667,
+   "BrainLat all": 65.78,
+   "BrainLat age-matched": 58.12,
+   "BrainLat FTD": 60.0,
+   "Tao Wu": 58.0,
+   "T1-only flip rate (%)": 26.73,
+   "Effective rank": 158.2212,
+   "CKA to V0": 0.6239,
+   "Probe: no. of sequences": 0.918,
+   "Probe: source": 0.5457
+  },
+  "B2": {
+   "PT002 binary": 57.9821,
+   "PT002 3-class": 41.0333,
+   "BrainLat all": 60.36,
+   "BrainLat age-matched": 59.17,
+   "BrainLat FTD": 60.29,
+   "Tao Wu": 52.0,
+   "T1-only flip rate (%)": 33.61,
+   "Effective rank": 156.1895,
+   "CKA to V0": 0.5444,
+   "Probe: no. of sequences": 0.9088,
+   "Probe: source": 0.5817
+  },
+  "B3": {
+   "PT002 binary": 59.1929,
+   "PT002 3-class": 36.9111,
+   "BrainLat all": 63.25,
+   "BrainLat age-matched": 57.62,
+   "BrainLat FTD": 64.21,
+   "Tao Wu": 50.5,
+   "T1-only flip rate (%)": 24.04,
+   "Effective rank": 153.0379,
+   "CKA to V0": 0.5781,
+   "Probe: no. of sequences": 0.9243,
+   "Probe: source": 0.4933
+  },
+  "A2": {
+   "PT002 binary": 64.481,
+   "PT002 3-class": 46.0259,
+   "BrainLat all": 59.1567,
+   "BrainLat age-matched": 60.8033,
+   "BrainLat FTD": 57.2733,
+   "Tao Wu": 54.25,
+   "T1-only flip rate (%)": 14.0267,
+   "Effective rank": 165.9549,
+   "CKA to V0": 0.697,
+   "Probe: no. of sequences": 0.8839,
+   "Probe: source": 0.4832
+  },
+  "C1": {
+   "PT002 binary": 66.2821,
+   "PT002 3-class": 46.7889,
+   "BrainLat all": 57.62,
+   "BrainLat age-matched": 58.62,
+   "BrainLat FTD": 60.42,
+   "Tao Wu": 50.0,
+   "T1-only flip rate (%)": 17.94,
+   "Effective rank": 164.1823,
+   "CKA to V0": 0.6348,
+   "Probe: no. of sequences": 0.8797,
+   "Probe: source": 0.501
+  },
+  "C2": {
+   "PT002 binary": 61.6607,
+   "PT002 3-class": 45.2111,
+   "BrainLat all": 60.9,
+   "BrainLat age-matched": 57.55,
+   "BrainLat FTD": 61.84,
+   "Tao Wu": 46.5,
+   "T1-only flip rate (%)": 32.11,
+   "Effective rank": 174.1738,
+   "CKA to V0": 0.589,
+   "Probe: no. of sequences": 0.9077,
+   "Probe: source": 0.5321
+  },
+  "C3": {
+   "PT002 binary": 68.6357,
+   "PT002 3-class": 45.2333,
+   "BrainLat all": 63.42,
+   "BrainLat age-matched": 61.37,
+   "BrainLat FTD": 58.035,
+   "Tao Wu": 45.0,
+   "T1-only flip rate (%)": 22.225,
+   "Effective rank": 154.9447,
+   "CKA to V0": 0.5811,
+   "Probe: no. of sequences": 0.913,
+   "Probe: source": 0.5248
+  },
+  "A3": {
+   "PT002 binary": 65.6274,
+   "PT002 3-class": 44.3111,
+   "BrainLat all": 61.58,
+   "BrainLat age-matched": 59.4133,
+   "BrainLat FTD": 64.57,
+   "Tao Wu": 53.1667,
+   "T1-only flip rate (%)": 13.17,
+   "Effective rank": 202.97,
+   "CKA to V0": 0.6367,
+   "Probe: no. of sequences": 0.9132,
+   "Probe: source": 0.5345
+  },
+  "D1": {
+   "PT002 binary": 74.3643,
+   "PT002 3-class": 46.6222,
+   "BrainLat all": 58.53,
+   "BrainLat age-matched": 52.21,
+   "BrainLat FTD": 59.7,
+   "Tao Wu": 63.75,
+   "T1-only flip rate (%)": 26.65,
+   "Effective rank": 184.095,
+   "CKA to V0": 0.6753,
+   "Probe: no. of sequences": 0.9298,
+   "Probe: source": 0.6261
+  },
+  "D2": {
+   "PT002 binary": 71.8321,
+   "PT002 3-class": 49.0778,
+   "BrainLat all": 56.49,
+   "BrainLat age-matched": 53.1,
+   "BrainLat FTD": 64.1,
+   "Tao Wu": 56.0,
+   "T1-only flip rate (%)": 20.38,
+   "Effective rank": 175.0443,
+   "CKA to V0": 0.633,
+   "Probe: no. of sequences": 0.9353,
+   "Probe: source": 0.6448
+  },
+  "D3": {
+   "PT002 binary": 69.975,
+   "PT002 3-class": 43.3889,
+   "BrainLat all": 56.76,
+   "BrainLat age-matched": 48.21,
+   "BrainLat FTD": 61.81,
+   "Tao Wu": 53.5,
+   "T1-only flip rate (%)": 26.57,
+   "Effective rank": 165.5061,
+   "CKA to V0": 0.561,
+   "Probe: no. of sequences": 0.9358,
+   "Probe: source": 0.6572
+  }
+ },
+ "per_model": {
+  "V0": {
+   "PT002 binary": 64.8643,
+   "PT002 3-class": 47.7778,
+   "BrainLat all": 58.11,
+   "BrainLat age-matched": 59.98,
+   "BrainLat FTD": 59.03,
+   "Tao Wu": 50.75,
+   "T1-only flip rate (%)": 12.52,
+   "Effective rank": 255.3492,
+   "CKA to V0": 1.0,
+   "Probe: no. of sequences": 0.918,
+   "Probe: source": 0.5859
+  },
+  "A1_s1": {
+   "PT002 binary": 65.8714,
+   "PT002 3-class": 48.4889,
+   "BrainLat all": 59.66,
+   "BrainLat age-matched": 59.02,
+   "BrainLat FTD": 56.33,
+   "Tao Wu": 53.5,
+   "T1-only flip rate (%)": 15.62,
+   "Effective rank": 166.881,
+   "CKA to V0": 0.6927,
+   "Probe: no. of sequences": 0.8655,
+   "Probe: source": 0.4576
+  },
+  "A1_s2": {
+   "PT002 binary": 64.7857,
+   "PT002 3-class": 45.8889,
+   "BrainLat all": 58.64,
+   "BrainLat age-matched": 60.1,
+   "BrainLat FTD": 56.23,
+   "Tao Wu": 64.0,
+   "T1-only flip rate (%)": 15.09,
+   "Effective rank": 170.1637,
+   "CKA to V0": 0.7111,
+   "Probe: no. of sequences": 0.8904,
+   "Probe: source": 0.4798
+  },
+  "A1_s3": {
+   "PT002 binary": 62.2143,
+   "PT002 3-class": 42.3889,
+   "BrainLat all": 61.98,
+   "BrainLat age-matched": 65.14,
+   "BrainLat FTD": 58.15,
+   "Tao Wu": 55.75,
+   "T1-only flip rate (%)": 15.38,
+   "Effective rank": 171.2394,
+   "CKA to V0": 0.6391,
+   "Probe: no. of sequences": 0.8738,
+   "Probe: source": 0.4734
+  },
+  "B1": {
+   "PT002 binary": 68.2571,
+   "PT002 3-class": 45.4667,
+   "BrainLat all": 65.78,
+   "BrainLat age-matched": 58.12,
+   "BrainLat FTD": 60.0,
+   "Tao Wu": 58.0,
+   "T1-only flip rate (%)": 26.73,
+   "Effective rank": 158.2212,
+   "CKA to V0": 0.6239,
+   "Probe: no. of sequences": 0.918,
+   "Probe: source": 0.5457
+  },
+  "B2": {
+   "PT002 binary": 57.9821,
+   "PT002 3-class": 41.0333,
+   "BrainLat all": 60.36,
+   "BrainLat age-matched": 59.17,
+   "BrainLat FTD": 60.29,
+   "Tao Wu": 52.0,
+   "T1-only flip rate (%)": 33.61,
+   "Effective rank": 156.1895,
+   "CKA to V0": 0.5444,
+   "Probe: no. of sequences": 0.9088,
+   "Probe: source": 0.5817
+  },
+  "B3": {
+   "PT002 binary": 59.1929,
+   "PT002 3-class": 36.9111,
+   "BrainLat all": 63.25,
+   "BrainLat age-matched": 57.62,
+   "BrainLat FTD": 64.21,
+   "Tao Wu": 50.5,
+   "T1-only flip rate (%)": 24.04,
+   "Effective rank": 153.0379,
+   "CKA to V0": 0.5781,
+   "Probe: no. of sequences": 0.9243,
+   "Probe: source": 0.4933
+  },
+  "A2_s1": {
+   "PT002 binary": 68.4964,
+   "PT002 3-class": 48.3111,
+   "BrainLat all": 61.65,
+   "BrainLat age-matched": 63.29,
+   "BrainLat FTD": 57.13,
+   "Tao Wu": 58.5,
+   "T1-only flip rate (%)": 14.66,
+   "Effective rank": 163.4763,
+   "CKA to V0": 0.6722,
+   "Probe: no. of sequences": 0.8816,
+   "Probe: source": 0.4743
+  },
+  "A2_s2": {
+   "PT002 binary": 59.2321,
+   "PT002 3-class": 44.8889,
+   "BrainLat all": 54.31,
+   "BrainLat age-matched": 59.52,
+   "BrainLat FTD": 57.46,
+   "Tao Wu": 52.75,
+   "T1-only flip rate (%)": 13.13,
+   "Effective rank": 169.1258,
+   "CKA to V0": 0.7364,
+   "Probe: no. of sequences": 0.8979,
+   "Probe: source": 0.4927
+  },
+  "A2_s3": {
+   "PT002 binary": 65.7143,
+   "PT002 3-class": 44.8778,
+   "BrainLat all": 61.51,
+   "BrainLat age-matched": 59.6,
+   "BrainLat FTD": 57.23,
+   "Tao Wu": 51.5,
+   "T1-only flip rate (%)": 14.29,
+   "Effective rank": 165.2626,
+   "CKA to V0": 0.6824,
+   "Probe: no. of sequences": 0.8722,
+   "Probe: source": 0.4825
+  },
+  "C1": {
+   "PT002 binary": 66.2821,
+   "PT002 3-class": 46.7889,
+   "BrainLat all": 57.62,
+   "BrainLat age-matched": 58.62,
+   "BrainLat FTD": 60.42,
+   "Tao Wu": 50.0,
+   "T1-only flip rate (%)": 17.94,
+   "Effective rank": 164.1823,
+   "CKA to V0": 0.6348,
+   "Probe: no. of sequences": 0.8797,
+   "Probe: source": 0.501
+  },
+  "C2": {
+   "PT002 binary": 61.6607,
+   "PT002 3-class": 45.2111,
+   "BrainLat all": 60.9,
+   "BrainLat age-matched": 57.55,
+   "BrainLat FTD": 61.84,
+   "Tao Wu": 46.5,
+   "T1-only flip rate (%)": 32.11,
+   "Effective rank": 174.1738,
+   "CKA to V0": 0.589,
+   "Probe: no. of sequences": 0.9077,
+   "Probe: source": 0.5321
+  },
+  "C3_s1": {
+   "PT002 binary": 70.8214,
+   "PT002 3-class": 47.1222,
+   "BrainLat all": 62.3,
+   "BrainLat age-matched": 58.38,
+   "BrainLat FTD": 59.55,
+   "Tao Wu": 47.0,
+   "T1-only flip rate (%)": 26.03,
+   "Effective rank": 150.8527,
+   "CKA to V0": 0.6149,
+   "Probe: no. of sequences": 0.9136,
+   "Probe: source": 0.5281
+  },
+  "C3_s2": {
+   "PT002 binary": 66.45,
+   "PT002 3-class": 43.3444,
+   "BrainLat all": 64.54,
+   "BrainLat age-matched": 64.36,
+   "BrainLat FTD": 56.52,
+   "Tao Wu": 43.0,
+   "T1-only flip rate (%)": 18.42,
+   "Effective rank": 159.0366,
+   "CKA to V0": 0.5473,
+   "Probe: no. of sequences": 0.9125,
+   "Probe: source": 0.5215
+  },
+  "A3_s1": {
+   "PT002 binary": 63.4571,
+   "PT002 3-class": 41.9444,
+   "BrainLat all": 63.38,
+   "BrainLat age-matched": 64.81,
+   "BrainLat FTD": 65.7,
+   "Tao Wu": 52.75,
+   "T1-only flip rate (%)": 15.36,
+   "Effective rank": 209.5753,
+   "CKA to V0": 0.6691,
+   "Probe: no. of sequences": 0.9132,
+   "Probe: source": 0.549
+  },
+  "A3_s2": {
+   "PT002 binary": 68.6286,
+   "PT002 3-class": 45.8778,
+   "BrainLat all": 61.33,
+   "BrainLat age-matched": 58.36,
+   "BrainLat FTD": 62.43,
+   "Tao Wu": 52.5,
+   "T1-only flip rate (%)": 11.64,
+   "Effective rank": 195.6376,
+   "CKA to V0": 0.6119,
+   "Probe: no. of sequences": 0.9045,
+   "Probe: source": 0.5309
+  },
+  "A3_s3": {
+   "PT002 binary": 64.7964,
+   "PT002 3-class": 45.1111,
+   "BrainLat all": 60.03,
+   "BrainLat age-matched": 55.07,
+   "BrainLat FTD": 65.58,
+   "Tao Wu": 54.25,
+   "T1-only flip rate (%)": 12.51,
+   "Effective rank": 203.6969,
+   "CKA to V0": 0.629,
+   "Probe: no. of sequences": 0.9218,
+   "Probe: source": 0.5237
+  },
+  "D1": {
+   "PT002 binary": 74.3643,
+   "PT002 3-class": 46.6222,
+   "BrainLat all": 58.53,
+   "BrainLat age-matched": 52.21,
+   "BrainLat FTD": 59.7,
+   "Tao Wu": 63.75,
+   "T1-only flip rate (%)": 26.65,
+   "Effective rank": 184.095,
+   "CKA to V0": 0.6753,
+   "Probe: no. of sequences": 0.9298,
+   "Probe: source": 0.6261
+  },
+  "D2": {
+   "PT002 binary": 71.8321,
+   "PT002 3-class": 49.0778,
+   "BrainLat all": 56.49,
+   "BrainLat age-matched": 53.1,
+   "BrainLat FTD": 64.1,
+   "Tao Wu": 56.0,
+   "T1-only flip rate (%)": 20.38,
+   "Effective rank": 175.0443,
+   "CKA to V0": 0.633,
+   "Probe: no. of sequences": 0.9353,
+   "Probe: source": 0.6448
+  },
+  "D3": {
+   "PT002 binary": 69.975,
+   "PT002 3-class": 43.3889,
+   "BrainLat all": 56.76,
+   "BrainLat age-matched": 48.21,
+   "BrainLat FTD": 61.81,
+   "Tao Wu": 53.5,
+   "T1-only flip rate (%)": 26.57,
+   "Effective rank": 165.5061,
+   "CKA to V0": 0.561,
+   "Probe: no. of sequences": 0.9358,
+   "Probe: source": 0.6572
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "note": "v5 supplementary analysis 3: how contrast and anatomy are organised at the token level (project card aim b).",
+ "n_participants": 80,
+ "sources": {
+  "HCP": 40,
+  "IXI": 40
+ },
+ "n_tokens_per_contrast": 11278,
+ "tissue_counts": {
+  "CSF": 110,
+  "GM": 5789,
+  "WM": 5379
+ },
+ "models": {
+  "V0": {
+   "contrast_T1_vs_T2": 0.9979,
+   "si_within_T1": 0.9879,
+   "si_T1_to_T2": 0.8878,
+   "ap_within_T1": 0.9958,
+   "ap_T1_to_T2": 0.9527,
+   "lr_within_T1": 0.9988,
+   "lr_T1_to_T2": 0.9952,
+   "tissue_within_T1": 0.5262,
+   "tissue_T1_to_T2": 0.3942,
+   "cos_same_position_diff_contrast": 0.2673,
+   "cos_same_contrast_diff_position": 0.2604
+  },
+  "A1": {
+   "contrast_T1_vs_T2": 0.9999,
+   "si_within_T1": 0.9878,
+   "si_T1_to_T2": 0.8414,
+   "ap_within_T1": 0.9943,
+   "ap_T1_to_T2": 0.9741,
+   "lr_within_T1": 0.9989,
+   "lr_T1_to_T2": 0.9972,
+   "tissue_within_T1": 0.5244,
+   "tissue_T1_to_T2": 0.3884,
+   "cos_same_position_diff_contrast": 0.2505,
+   "cos_same_contrast_diff_position": 0.3431
+  },
+  "A2": {
+   "contrast_T1_vs_T2": 0.9994,
+   "si_within_T1": 0.9873,
+   "si_T1_to_T2": 0.8337,
+   "ap_within_T1": 0.9936,
+   "ap_T1_to_T2": 0.9786,
+   "lr_within_T1": 0.9989,
+   "lr_T1_to_T2": 0.9965,
+   "tissue_within_T1": 0.5354,
+   "tissue_T1_to_T2": 0.3829,
+   "cos_same_position_diff_contrast": 0.227,
+   "cos_same_contrast_diff_position": 0.3502
+  },
+  "A3": {
+   "contrast_T1_vs_T2": 0.9982,
+   "si_within_T1": 0.9892,
+   "si_T1_to_T2": 0.8597,
+   "ap_within_T1": 0.9959,
+   "ap_T1_to_T2": 0.9538,
+   "lr_within_T1": 0.9992,
+   "lr_T1_to_T2": 0.9977,
+   "tissue_within_T1": 0.5427,
+   "tissue_T1_to_T2": 0.3874,
+   "cos_same_position_diff_contrast": 0.2637,
+   "cos_same_contrast_diff_position": 0.2777
+  },
+  "B3": {
+   "contrast_T1_vs_T2": 0.9999,
+   "si_within_T1": 0.9841,
+   "si_T1_to_T2": 0.7982,
+   "ap_within_T1": 0.99,
+   "ap_T1_to_T2": 0.9502,
+   "lr_within_T1": 0.9989,
+   "lr_T1_to_T2": 0.989,
+   "tissue_within_T1": 0.5429,
+   "tissue_T1_to_T2": 0.379,
+   "cos_same_position_diff_contrast": 0.2628,
+   "cos_same_contrast_diff_position": 0.4503
+  },
+  "C3": {
+   "contrast_T1_vs_T2": 0.9988,
+   "si_within_T1": 0.9844,
+   "si_T1_to_T2": 0.8584,
+   "ap_within_T1": 0.9935,
+   "ap_T1_to_T2": 0.9622,
+   "lr_within_T1": 0.999,
+   "lr_T1_to_T2": 0.9878,
+   "tissue_within_T1": 0.5513,
+   "tissue_T1_to_T2": 0.3731,
+   "cos_same_position_diff_contrast": 0.2058,
+   "cos_same_contrast_diff_position": 0.4486
+  }
+ },
+ "chance": {
+  "contrast": 0.5,
+  "si": 0.3333333333333333,
+  "ap": 0.3333333333333333,
+  "lr": 0.5,
+  "tissue": 0.3333333333333333
+ }
+}

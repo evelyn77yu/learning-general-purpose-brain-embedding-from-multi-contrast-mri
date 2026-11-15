@@ -1,0 +1,41 @@
+{
+ "n_pairs": 11278,
+ "models": {
+  "V0": {
+   "derangement": 0.2564,
+   "random_perm_fixed_point_fraction": 0.0067
+  },
+  "A1": {
+   "derangement": 0.3394,
+   "random_perm_fixed_point_fraction": 0.0069
+  },
+  "A2": {
+   "derangement": 0.3492,
+   "random_perm_fixed_point_fraction": 0.0063
+  },
+  "A3": {
+   "derangement": 0.2719,
+   "random_perm_fixed_point_fraction": 0.0077
+  },
+  "B3": {
+   "derangement": 0.4519,
+   "random_perm_fixed_point_fraction": 0.0061
+  },
+  "C3": {
+   "derangement": 0.4443,
+   "random_perm_fixed_point_fraction": 0.0067
+  },
+  "D1": {
+   "derangement": 0.3146,
+   "random_perm_fixed_point_fraction": 0.0066
+  },
+  "D2": {
+   "derangement": 0.2692,
+   "random_perm_fixed_point_fraction": 0.0076
+  },
+  "D3": {
+   "derangement": 0.3024,
+   "random_perm_fixed_point_fraction": 0.0067
+  }
+ }
+}

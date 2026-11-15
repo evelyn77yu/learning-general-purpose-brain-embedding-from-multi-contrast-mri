@@ -1,0 +1,26 @@
+{
+ "models": {
+  "D1": {
+   "age_group": 0.4196,
+   "sex": 0.6472,
+   "n_sequences": 0.9298,
+   "source": 0.6261,
+   "contrast_id": 0.9442
+  },
+  "D2": {
+   "age_group": 0.4024,
+   "sex": 0.6938,
+   "n_sequences": 0.9353,
+   "source": 0.6448,
+   "contrast_id": 0.9528
+  },
+  "D3": {
+   "age_group": 0.4024,
+   "sex": 0.657,
+   "n_sequences": 0.9358,
+   "source": 0.6572,
+   "contrast_id": 0.9622
+  }
+ },
+ "protocol": "Attribute and contrast-identity probes for the hybrid scaling models D1-D3 (first seed), identical protocol to\nrevision_evidence_20261107/code/b1_probe.py (corrected: scaler in fold) and thesis_v5 contrast_id.py. CPU only."
+}

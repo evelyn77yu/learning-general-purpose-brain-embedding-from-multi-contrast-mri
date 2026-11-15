@@ -1,0 +1,339 @@
+{
+ "balance": {
+  "brainlat": {
+   "n": 110,
+   "positives": 76,
+   "negatives": 34,
+   "diagnoses": {
+    "AD": 50,
+    "CN": 34,
+    "FTD": 26
+   },
+   "age_pos_mean_sd": [
+    70.5,
+    10.1
+   ],
+   "age_neg_mean_sd": [
+    64.1,
+    10.0
+   ],
+   "age_smd": 0.634,
+   "female_pos": 0.553,
+   "female_neg": 0.618,
+   "sex_smd": -0.131,
+   "age_missing": 0
+  },
+  "brainlat_am": {
+   "n": 64,
+   "positives": 32,
+   "negatives": 32,
+   "diagnoses": {
+    "AD": 17,
+    "CN": 32,
+    "FTD": 15
+   },
+   "age_pos_mean_sd": [
+    63.3,
+    7.8
+   ],
+   "age_neg_mean_sd": [
+    65.4,
+    8.7
+   ],
+   "age_smd": -0.249,
+   "female_pos": 0.562,
+   "female_neg": 0.625,
+   "sex_smd": -0.126,
+   "age_missing": 0
+  },
+  "brainlat_ftd": {
+   "n": 60,
+   "positives": 26,
+   "negatives": 34,
+   "diagnoses": {
+    "CN": 34,
+    "FTD": 26
+   },
+   "age_pos_mean_sd": [
+    65.4,
+    9.7
+   ],
+   "age_neg_mean_sd": [
+    64.1,
+    10.0
+   ],
+   "age_smd": 0.133,
+   "female_pos": 0.5,
+   "female_neg": 0.618,
+   "sex_smd": -0.235,
+   "age_missing": 0
+  },
+  "brainlat_ad": {
+   "n": 84,
+   "positives": 50,
+   "negatives": 34,
+   "diagnoses": {
+    "AD": 50,
+    "CN": 34
+   },
+   "age_pos_mean_sd": [
+    73.1,
+    9.3
+   ],
+   "age_neg_mean_sd": [
+    64.1,
+    10.0
+   ],
+   "age_smd": 0.93,
+   "female_pos": 0.58,
+   "female_neg": 0.618,
+   "sex_smd": -0.076,
+   "age_missing": 0
+  }
+ },
+ "baselines": {
+  "brainlat": {
+   "age_sex": 52.42,
+   "site": 63.29,
+   "age_sex_site": 62.93,
+   "image_V0": 58.11,
+   "image_plus_age_sex_site_V0": 59.81,
+   "image_A1": 59.66,
+   "image_plus_age_sex_site_A1": 59.9,
+   "image_A2": 63.38,
+   "image_plus_age_sex_site_A2": 63.73,
+   "image_B1": 65.78,
+   "image_plus_age_sex_site_B1": 67.8,
+   "image_C3": 62.3,
+   "image_plus_age_sex_site_C3": 65.96
+  },
+  "brainlat_am": {
+   "age_sex": 46.45,
+   "site": 64.79,
+   "age_sex_site": 63.86,
+   "image_V0": 59.98,
+   "image_plus_age_sex_site_V0": 62.71,
+   "image_A1": 59.02,
+   "image_plus_age_sex_site_A1": 59.26,
+   "image_A2": 64.81,
+   "image_plus_age_sex_site_A2": 62.83,
+   "image_B1": 58.12,
+   "image_plus_age_sex_site_B1": 59.67,
+   "image_C3": 58.38,
+   "image_plus_age_sex_site_C3": 59.4
+  },
+  "brainlat_ftd": {
+   "age_sex": 47.2,
+   "site": 58.63,
+   "age_sex_site": 58.49,
+   "image_V0": 59.03,
+   "image_plus_age_sex_site_V0": 60.33,
+   "image_A1": 56.33,
+   "image_plus_age_sex_site_A1": 57.27,
+   "image_A2": 65.7,
+   "image_plus_age_sex_site_A2": 65.41,
+   "image_B1": 60.0,
+   "image_plus_age_sex_site_B1": 59.96,
+   "image_C3": 59.55,
+   "image_plus_age_sex_site_C3": 61.22
+  },
+  "brainlat_ad": {
+   "age_sex": 63.97,
+   "site": 71.26,
+   "age_sex_site": 72.94,
+   "image_V0": 59.26,
+   "image_plus_age_sex_site_V0": 60.45,
+   "image_A1": 61.86,
+   "image_plus_age_sex_site_A1": 63.07,
+   "image_A2": 65.02,
+   "image_plus_age_sex_site_A2": 66.23,
+   "image_B1": 68.77,
+   "image_plus_age_sex_site_B1": 71.09,
+   "image_C3": 71.47,
+   "image_plus_age_sex_site_C3": 72.79
+  }
+ },
+ "site_by_diagnosis": {
+  "brainlat": {
+   "AR": {
+    "positive": 0,
+    "negative": 1
+   },
+   "CLA": {
+    "positive": 4,
+    "negative": 0
+   },
+   "CLB": {
+    "positive": 34,
+    "negative": 11
+   },
+   "COA": {
+    "positive": 0,
+    "negative": 9
+   },
+   "COB": {
+    "positive": 25,
+    "negative": 12
+   },
+   "MXB": {
+    "positive": 2,
+    "negative": 0
+   },
+   "PE": {
+    "positive": 10,
+    "negative": 1
+   },
+   "unknown": {
+    "positive": 1,
+    "negative": 0
+   }
+  },
+  "brainlat_manufacturer": {
+   "Siemens": 43,
+   "nan": 37,
+   "Philips": 26,
+   "GE": 3,
+   "Philips Medical Systems": 1
+  },
+  "brainlat_am": {
+   "AR": {
+    "positive": 0,
+    "negative": 1
+   },
+   "CLA": {
+    "positive": 3,
+    "negative": 0
+   },
+   "CLB": {
+    "positive": 8,
+    "negative": 11
+   },
+   "COA": {
+    "positive": 0,
+    "negative": 9
+   },
+   "COB": {
+    "positive": 14,
+    "negative": 10
+   },
+   "MXB": {
+    "positive": 1,
+    "negative": 0
+   },
+   "PE": {
+    "positive": 6,
+    "negative": 1
+   }
+  },
+  "brainlat_am_manufacturer": {
+   "nan": 24,
+   "Siemens": 19,
+   "Philips": 19,
+   "Philips Medical Systems": 1,
+   "GE": 1
+  },
+  "brainlat_ftd": {
+   "AR": {
+    "positive": 0,
+    "negative": 1
+   },
+   "CLA": {
+    "positive": 1,
+    "negative": 0
+   },
+   "CLB": {
+    "positive": 7,
+    "negative": 11
+   },
+   "COA": {
+    "positive": 0,
+    "negative": 9
+   },
+   "COB": {
+    "positive": 17,
+    "negative": 12
+   },
+   "MXB": {
+    "positive": 1,
+    "negative": 0
+   },
+   "PE": {
+    "positive": 0,
+    "negative": 1
+   }
+  },
+  "brainlat_ftd_manufacturer": {
+   "nan": 29,
+   "Philips Medical Systems": 1,
+   "Siemens": 13,
+   "Philips": 15,
+   "GE": 2
+  },
+  "brainlat_ad": {
+   "AR": {
+    "positive": 0,
+    "negative": 1
+   },
+   "CLA": {
+    "positive": 3,
+    "negative": 0
+   },
+   "CLB": {
+    "positive": 27,
+    "negative": 11
+   },
+   "COA": {
+    "positive": 0,
+    "negative": 9
+   },
+   "COB": {
+    "positive": 8,
+    "negative": 12
+   },
+   "MXB": {
+    "positive": 1,
+    "negative": 0
+   },
+   "PE": {
+    "positive": 10,
+    "negative": 1
+   },
+   "unknown": {
+    "positive": 1,
+    "negative": 0
+   }
+  },
+  "brainlat_ad_manufacturer": {
+   "Siemens": 36,
+   "nan": 20,
+   "Philips": 26,
+   "GE": 1,
+   "Philips Medical Systems": 1
+  }
+ },
+ "qc": {
+  "BrainLat_110": {
+   "n": 110,
+   "mask_volume_ml_median": 1279.8,
+   "mask_volume_ml_range": [
+    1034.7,
+    1663.8
+   ],
+   "screening_flags": {},
+   "visual_review": "spot check of atypical-geometry cases only; not case-by-case"
+  },
+  "TaoWu_40": {
+   "n": 40,
+   "mask_volume_ml_median": 1342.6,
+   "mask_volume_ml_range": [
+    1053.0,
+    1620.9
+   ],
+   "screening_flags": {},
+   "visual_review": "spot check of atypical-geometry cases only; not case-by-case"
+  },
+  "PT002": {
+   "note": "processed 2026-09 by the original PT002 pipeline (T1 brain extraction, T2/FLAIR aligned to T1 and masked); per-case QC records are not archived with this evidence package"
+  }
+ }
+}
